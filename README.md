@@ -6,7 +6,7 @@ bertambah satu dan motor bergetar sebentar. Hitungan tersimpan walau alat
 dimatikan, dan getar panjang menandai target tercapai.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://youtube.com/shorts/gOIcoLzmV58
 
 ## Komponen
 
